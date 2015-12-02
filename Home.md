@@ -32,3 +32,4 @@ ls -a (-a shows all files including those hidden)
 
 git clone (copy of NLTK rep from github) (i.e.: https://github.com/kelpenhagen/NLTK.git)
 
+
